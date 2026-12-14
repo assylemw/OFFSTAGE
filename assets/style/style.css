@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.nav-img {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.our-story {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.our-story a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.our-story a::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+}
+
+.our-story span {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.our-story a:hover span {
+    transform: translateY(5px);
+}
+
+.shop-screen {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.shop-navbar {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #fff;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-left a {
+    font-family: 'Anton', sans-serif;
+    font-size: 10px;
+    color: #000;
+    text-decoration: none;
+
+    position: relative;
+}
+
+.nav-left a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 1px;
+    background-color: #782C35;
+    transition: width 0.25s ease;
+}
+
+.nav-left a:hover::after {
+    width: 100%;
+}
+
+.nav-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-family: 'Anton', sans-serif;
+    font-size: 19px;
+    color: #000;
+    text-decoration: none;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-right img {
+    width: 13px;
+    height: 13px;
+    object-fit: contain;
+    display: block;
+}
+
+.fashion-gallery {
+    width: 100%;
+    height: calc(100vh - 45px);
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    overflow: hidden;
+}
+
+.fashion-item {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.fashion-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+@media (max-width: 600px) {
+
+    .slide {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .our-story {
+        bottom: 25px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .shop-navbar {
+        height: 45px;
+    }
+
+    .nav-left {
+        gap: 10px;
+    }
+
+    .nav-left a {
+        font-size: 8px;
+    }
+
+    .nav-logo {
+        font-size: 16px;
+    }
+
+    .fashion-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        height: calc(100vh - 45px);
+    }
+
+}
